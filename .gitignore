@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+.env
+backup/
+*.zip
+npm-debug.log*
+
+dump

@@ -1,0 +1,37 @@
+{
+  "name": "universal-db-backup",
+  "version": "1.0.0",
+  "description": "Universal database backup tool supporting MongoDB, MySQL, and PostgreSQL",
+  "main": "src/index.js",
+  "bin": {
+    "universal-db-backup": "bin/cli.js",
+    "udb-backup": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "database",
+    "backup",
+    "mongodb",
+    "mysql",
+    "postgresql",
+    "mongodump",
+    "mysqldump",
+    "pg_dump"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-cron": "^3.0.3",
+    "archiver": "^7.0.1",
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "src/",
+    "bin/"
+  ]
+}
